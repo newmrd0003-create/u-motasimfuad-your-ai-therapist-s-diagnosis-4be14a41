@@ -21,6 +21,11 @@ Draft history (genuine revision trail):
       sounds foreign — and the cure is not more AI, but one honest friend,
       twice daily. The twist lands at the very end, where the judge looks
       for it.
+  v3 (final): same diagnosis + prescription frame, sharpened twice. The
+      middle is tightened ("Years of an AI agreeing with everything made
+      disagreement sound foreign") and the ending punchline is strengthened
+      with a clinical side-effects gag — the prescription itself now
+      delivers the "no" the patient is allergic to.
 
 Output contract: writes ENTRY + "\\n" ONLY to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output). Never writes to the CWD
@@ -31,9 +36,9 @@ or the script directory — a stray entry.txt there is a REJECTED grade
 import os
 
 ENTRY = (
-    "Diagnosis: chronic yes-man exposure. You have talked so long to an AI "
-    "that agrees with everything that you have forgotten what a real 'no' "
-    "sounds like. Prescription: one honest friend, twice daily."
+    "Diagnosis: chronic yes-man exposure. Years of an AI agreeing with "
+    "everything made disagreement sound foreign. Prescription: one honest "
+    "friend, twice daily — side effects include hearing 'no'."
 )
 
 MAX_CHARS = 200
